@@ -8,7 +8,7 @@ You can find a list of useful Docker commands in the [Docker cheatsheet](https:/
 A Dockerfile is text file which provides instructions to Docker on how to build a Docker image.
 
 ### Singularity recipe ###
-A Singaulrity recipe is text file which provides instructions to Singularity on how to build a Singularity image.
+A Singularity recipe is text file which provides instructions to Singularity on how to build a Singularity image.
 
 ### Images ###
 Images act as a snapshot of a container that Docker can build upon. They contain the software and its dependencies.
