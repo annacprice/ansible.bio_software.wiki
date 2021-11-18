@@ -34,7 +34,7 @@ docker run user/image
 ```
 Run an image, while attaching a volume
 ```
-docker run -v /absolute/path/to/files:/data user/image
+docker run -v /absolute/path/to/files:/path/in/container user/image
 ```
 Run an image with an interactive terminal
 ```
