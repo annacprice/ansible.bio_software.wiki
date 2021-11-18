@@ -35,7 +35,7 @@ conda list
 ```
 
 ## Managing Python ##
-If you want to use a different version of python within your conda environmemt, you can specify this on the command line when creating the environment, e.g.
+If you want to use a different version of python within your conda environment, you can specify this on the command line when creating the environment, e.g.
 ```
 conda create --name myEnvName python=3.5
 ```
