@@ -30,19 +30,19 @@ docker build -t imagename -f path/to/Dockerfile
 ```
 Run an image, creating a container
 ```
-docker run image
+docker run imagename
 ```
 Run an image, while attaching a volume
 ```
-docker run -v /absolute/path/to/files:/path/in/container image
+docker run -v /absolute/path/to/files:/path/in/container imagename
 ```
 Run an image with an interactive terminal
 ```
-docker run -it image
+docker run -it imagename
 ```
 Run an image, and delete the container once it's stopped running
 ```
-docker run --rm image
+docker run --rm imagename
 ```
 Start/stop a container
 ```
@@ -71,5 +71,5 @@ Volumes are used to manage data in Docker. By default the data in a container wi
 
 We can attach a host volume to any directory in the container using the -v flag. Note that when attaching a volume you must provide Docker with the absolute (full) path.
 ```
-docker run -v /path/to/volume/on/host:/path/to/directory/in/container image
+docker run -v /path/to/volume/on/host:/path/to/directory/in/container imagename
 ```
