@@ -29,7 +29,7 @@ To install a new software package in your current environment
 ```
 conda install packageName
 ```
-To check the conda packages installed in your current environemt
+To check the conda packages installed in your current environment
 ```
 conda list
 ```
