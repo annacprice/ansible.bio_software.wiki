@@ -10,6 +10,10 @@ Or to upgrade only a specific package:
 ```
 sudo apt-get upgrade packageName
 ```
+To search for a package
+```
+apt-cache search keyword
+```
 To install a new package with apt-get:
 ```
 sudo apt-get install packageName
