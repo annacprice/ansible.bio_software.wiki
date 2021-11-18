@@ -1,7 +1,5 @@
 Docker and Singularity are container engines which can be used to deploy software packages in a lightweight, standalone, reproducible environment. Using containers, software is packaged with its dependencies and is isolated from the host machine. This ensures software runs uniformly regardless of infrastructure.
 
-You can find a list of useful Docker commands in the [Docker cheatsheet](https://github.com/annacprice/nlp-bio-tools/wiki/Docker-Cheat-Sheet) 
-
 ## Useful Definitions
 
 ### Dockerfile ###
