@@ -6,7 +6,7 @@ docker search searchterm
 ```
 Download an image from Docker Hub
 ```
-docker pull user/image
+docker pull user:image
 ```
 
 ## Finding Image and Container Information ##
@@ -30,19 +30,19 @@ docker build -t imagename -f path/to/Dockerfile
 ```
 Run an image, creating a container
 ```
-docker run user/image
+docker run image
 ```
 Run an image, while attaching a volume
 ```
-docker run -v /absolute/path/to/files:/path/in/container user/image
+docker run -v /absolute/path/to/files:/path/in/container image
 ```
 Run an image with an interactive terminal
 ```
-docker run -it user/image
+docker run -it image
 ```
 Run an image, and delete the container once it's stopped running
 ```
-docker run --rm user/image
+docker run --rm image
 ```
 Start/stop a container
 ```
@@ -71,5 +71,5 @@ Volumes are used to manage data in Docker. By default the data in a container wi
 
 We can attach a host volume to any directory in the container using the -v flag. Note that when attaching a volume you must provide Docker with the absolute (full) path.
 ```
-docker run -v /path/to/volume/on/host:/path/to/directory/in/container imagename
+docker run -v /path/to/volume/on/host:/path/to/directory/in/container image
 ```
