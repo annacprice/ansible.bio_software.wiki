@@ -26,7 +26,7 @@ docker images
 ## Working with Images and Containers ##
 Build an image from a Dockerfile
 ```
-docker build -t imagename -f /path/to/Dockerfile
+docker build -t imagename -f path/to/Dockerfile
 ```
 Run an image, creating a container
 ```
@@ -34,7 +34,7 @@ docker run user/image
 ```
 Run an image, while attaching a volume
 ```
-docker run -v absolute/path/to/files:/data user/image
+docker run -v /absolute/path/to/files:/data user/image
 ```
 Run an image with an interactive terminal
 ```
